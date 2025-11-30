@@ -1,4 +1,6 @@
-# hello-sketch
+# p5js Project Template
+
+Version 0.0.1
 
 This is where I am going to start setting up my environment to play around with p5js.
 
@@ -6,7 +8,8 @@ This is where I am going to start setting up my environment to play around with 
 - [x] Reformat all the files in the plugin project
 - [x] Check and see if the autocomplete is working.
 - [ ] Setup vscode
-  - [ ] Fonts (I used monaspace [repo](https://github.com/githubnext/monaspace))
+  - [ ] Relative Line Numbers
+  - [x] Fonts (I used monaspace [repo](https://github.com/githubnext/monaspace))
   - [ ] Setup Theme
     - [x] Currently playing with Monokai Vibrant
     - [ ] Could also look into cat
