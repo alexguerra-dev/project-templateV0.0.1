@@ -8,20 +8,21 @@ This is where I am going to start setting up my environment to play around with 
 - [x] Reformat all the files in the plugin project
 - [x] Check and see if the autocomplete is working.
 - [ ] Setup vscode
-  - [ ] Relative Line Numbers
+  - [x] Relative Line Numbers
   - [x] Fonts (I used monaspace [repo](https://github.com/githubnext/monaspace))
-  - [ ] Setup Theme
+  - [x] Setup Theme
     - [x] Currently playing with Monokai Vibrant
-    - [ ] Could also look into cat
-  - [ ] Remove the indicator that shows changes to the file in the gutter
+    - [x] Could also look into cat
+  - [x] Remove the indicator that shows changes to the file in the gutter
 - [ ] Add _data_ to the `assets` folder
   - [ ] text files
     - [x] ff7 guides
       - [x] Battle Mechanics
       - [x] Enemy Mechanics
       - [x] Party Mechanics
-    - [ ] Empty Text File
+    - [x] Empty Text File
   - [ ] Add CSV files
+    - [ ] Find some cool csv data (might just ask ai to generate,... or, I could get faker)
     - [ ] Add empty CSV
   - [ ] Add json files
     - [ ] Add empty file
